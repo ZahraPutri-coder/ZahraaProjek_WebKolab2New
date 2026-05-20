@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Experience Building a Website</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body{
+      font-family: Georgia, serif;
+      background: linear-gradient(to bottom, #7c4a72, #b59cff);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column; /* tambahkan ini */
+      padding: 40px 20px 0;
+    }
+
+    .container{
+      width: 100%;
+      max-width: 850px;
+      margin: auto;
+      position: relative;
+      flex: 1; /* tambahkan ini */
+    }
+
+    .title-box{
+      width: 70%;
+      margin: 0 auto;
+      background: #eee1db;
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .title-box h1{
+      font-size: 32px;
+      letter-spacing: 5px;
+      color: #4d3537;
+      font-family: Arial, sans-serif;
+    }
+
+    .content{
+      background: #dcc6e5;
+      margin-top: -30px;
+      padding: 90px 45px 50px;
+      border-radius: 25px;
+      color: #3f2d35;
+      line-height: 1.8;
+      font-size: 22px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .content p{
+      margin-bottom: 35px;
+      text-align: justify;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px){
+
+      .title-box{
+        width: 90%;
+        padding: 20px;
+      }
+
+      .title-box h1{
+        font-size: 22px;
+        letter-spacing: 3px;
+      }
+
+      .content{
+        padding: 70px 25px 35px;
+        font-size: 17px;
+      }
+    }
+
+    @media (max-width: 480px){
+
+      .title-box h1{
+        font-size: 18px;
+        letter-spacing: 2px;
+      }
+
+      .content{
+        font-size: 15px;
+        line-height: 1.7; 
+        padding: 65px 18px 30px;
+      }
+    }
+  
+    /* FOOTER */
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#dcc6f0;
+      font-size:12px;
+      margin-top: 30px; /* tambahkan ini */
+      max-width: 100%;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="title-box">
+      <h1>My Experience Making a Website</h1>
+    </div>
+
+    <div class="content">
+
+      <p>
+        A few weeks ago, I made a website for my school project. At first, I felt a little confused because this was not easy, but I was also excited to try something new.
+      </p>
+
+      <p>
+        Before starting, I looked for some references from Pinterest and other websites to get ideas about the design. After that, I made a simple design in Figma so I could imagine how my website would look. I also prepared some things that I wanted to add, like my profile, hobbies, skills, and some project results.
+      </p>
+
+      <p>
+        Then, I started coding using HTML, CSS, and JavaScript. At first, there were many errors, and sometimes the layout looked messy. I had to fix the code many times until it finally worked properly. I also tried to make the website responsive, so it could still look good on a phone or laptop.
+      </p>
+
+      <p>
+      
+After spending a lot of time editing and fixing, my website was finally finished. I felt happy and proud because I made it by myself. Even though it was tiring, I learned many new things and became more confident in coding.
+      </p>
+
+
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 ZahraPutriFiliyana. Web Developer Portfolio
+  </footer>
+
+</body>
+</html>

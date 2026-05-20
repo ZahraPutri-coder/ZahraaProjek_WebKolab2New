@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zahra Putri Filyana - Portfolio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Page Loader -->
+<div class="page-loader" id="loader">
+  <div class="loader-text">Zahra ✨</div>
+</div>
+
+<!-- Sidebar -->
+<nav class="sidebar" id="sidebar">
+  <div class="sidebar-title">
+    <span>✦</span> Side Menu
+  </div>
+
+
+  
+  <a class="nav-item active" href="#about">
+    <span class="icon">♡</span> About
+  </a>
+
+  <a class="nav-item" href="#skill">
+    <span class="icon">✶</span> Skill
+  </a>
+
+  <a class="nav-item" href="#project">
+    <span class="icon">◻</span> Project
+  </a>
+
+  <a class="nav-item" href="#contact">
+    <span class="icon">✉</span> Contact
+  </a>
+
+  <a  class="nav" href="experience.html"><span class="icon">▷</span>
+    Experience
+  </a>
+</nav>
+
+
+
+<!-- Main -->
+<main class="main">
+
+  <!-- Hero -->
+  <section class="hero" id="about">
+
+    <div class="hero-text">
+      <div class="hero-greeting">
+        Hi, I'm <span class="name-colored">Zahra</span>
+      </div>
+
+      <p class="hero-sub">
+        I'm a <span class="highlight">Software Engineering</span><br>
+        student at SMK Negeri Tengaran.
+      </p>
+
+      <div class="social-links">
+        <a href="#" title="Twitter">🐦</a>
+        <a href="#" title="Instagram">📸</a>
+        <a href="tel:082137628933" title="Phone">📞</a>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+        <img src="2.jpeg">
+      
+    </div>
+
+  </section>
+
+  <!-- About -->
+  <section id="about-section">
+
+    <div class="section-title">
+      About <span>Me</span>
+    </div>
+
+    <div class="title-underline"></div>
+
+    <p class="about-text reveal">
+      I am a student at SMK Negeri Tengaran with an interest in Software Engineering.
+      Currently in my second semester, I continue to develop my skills in programming
+      and web development, and I enjoy learning new things and building projects.
+    </p>
+
+  </section>
+
+  <!-- Skills -->
+  <section id="skill">
+
+    <div class="section-title">
+      My <span>Skill</span>
+    </div>
+
+    <div class="title-underline"></div>
+
+    <div class="skills-grid">
+
+      <!-- HTML -->
+      <div class="skill-item reveal" data-delay="0">
+
+        <div class="skill-circle">
+          <svg viewBox="0 0 80 80">
+            <circle class="circle-bg" cx="40" cy="40" r="32"/>
+            <circle class="circle-fill" cx="40" cy="40" r="32" data-percent="50"/>
+          </svg>
+
+          <div class="skill-percent">50%</div>
+        </div>
+
+        <div class="skill-name">HTML</div>
+
+      </div>
+
+      <!-- CSS -->
+      <div class="skill-item reveal" data-delay="100">
+
+        <div class="skill-circle">
+          <svg viewBox="0 0 80 80">
+            <circle class="circle-bg" cx="40" cy="40" r="32"/>
+            <circle class="circle-fill" cx="40" cy="40" r="32" data-percent="30"/>
+          </svg>
+
+          <div class="skill-percent">30%</div>
+        </div>
+
+        <div class="skill-name">CSS</div>
+
+      </div>
+
+      <!-- JS -->
+      <div class="skill-item reveal" data-delay="200">
+
+        <div class="skill-circle">
+          <svg viewBox="0 0 80 80">
+            <circle class="circle-bg" cx="40" cy="40" r="32"/>
+            <circle class="circle-fill" cx="40" cy="40" r="32" data-percent="30"/>
+          </svg>
+
+          <div class="skill-percent">30%</div>
+        </div>
+
+        <div class="skill-name">JS</div>
+
+      </div>
+
+      <!-- FIGMA -->
+      <div class="skill-item reveal" data-delay="300">
+
+        <div class="skill-circle">
+          <svg viewBox="0 0 80 80">
+            <circle class="circle-bg" cx="40" cy="40" r="32"/>
+            <circle class="circle-fill" cx="40" cy="40" r="32" data-percent="80"/>
+          </svg>
+
+          <div class="skill-percent">80%</div>
+        </div>
+
+        <div class="skill-name">FIGMA</div>
+
+      </div>
+
+      <!-- BOOTSTRAP -->
+      <div class="skill-item reveal" data-delay="400">
+
+        <div class="skill-circle">
+          <svg viewBox="0 0 80 80">
+            <circle class="circle-bg" cx="40" cy="40" r="32"/>
+            <circle class="circle-fill" cx="40" cy="40" r="32" data-percent="50"/>
+          </svg>
+
+          <div class="skill-percent">50%</div>
+        </div>
+
+        <div class="skill-name">BOOTSTRAP</div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Project -->
+  <section id="project">
+
+    <div class="section-title">
+      My <span>Project</span>
+    </div>
+
+    <div class="title-underline"></div>
+
+    <div class="projects-carousel">
+
+      <button class="carousel-btn prev" onclick="moveCarousel(-1)">‹</button>
+
+      <div class="projects-track" id="track">
+
+        <div class="project-card reveal">
+          <a href="https://zahraputri-coder.github.io/ZahraaProjek_WebLingkungan/">
+              <img  class="img"    src="weblingkungan.jpeg"></a>
+        </div>
+
+        <div class="project-card reveal project-two">
+         <a href="https://zahraputri-coder.github.io/ZahraaProjek_WebSweetCake/">
+              <img  class="img"    src="webcake.jpeg"></a>
+        </div>
+
+        <div class="project-card reveal project-three">
+          <a href="https://zahraputri-coder.github.io/ZahraaProjek_WebMusicKonser/">
+              <img  class="img"    src="webkonser.jpeg"></a>
+        </div>
+
+        <div class="project-card reveal project-four">
+          <a href="https://zahraputri-coder.github.io/ZahraaProjek_LandingpageSMK/">
+              <img  class="img"    src="websmk.jpeg"></a>
+        </div>
+
+        <div class="project-card reveal project-four">
+          <a href="https://gilang-xrpl1.github.io/kolaborasi-semester-1-html/">
+              <img  class="img"    src="kolab1.jpeg"></a>
+        </div>
+
+      </div>
+
+      <button class="carousel-btn next" onclick="moveCarousel(1)">›</button>
+
+    </div>
+
+  </section>
+  <!-- Contact -->
+<section id="contact">
+
+  <div class="section-title">
+    Contact <span>Me</span>
+  </div>
+
+  <div class="title-underline"></div>
+
+  <div class="contact-container">
+
+    <!-- FORM -->
+    <form class="contact-form reveal" onsubmit="handleSubmit(event)">
+
+      <div class="form-group">
+        <label>Name</label>
+        <input type="text" placeholder="Nama">
+      </div>
+
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text" placeholder="Username">
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="Nama Email">
+      </div>
+
+      <div class="form-group">
+        <label>Message</label>
+        <textarea placeholder="Message"></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn ripple">
+        Submit
+      </button>
+
+    </form>
+
+    <!-- CONTACT INFO -->
+    <div class="contact-form reveal">
+
+      <div class="form-group card ">
+        <div class="ico">📞</div>
+        <span>082137628933</span>
+      </div>
+
+      <div class="info-item">
+        <div class="ico">📍</div>
+        <span>Jawa Tengah</span>
+      </div>
+
+      <div class="info-item">
+        <div class="ico">✉</div>
+        <span>flynnaa9@gmail.com</span>
+      </div>
+
+      <div class="info-item">
+        <div class="ico">📘</div>
+        <span>facebook.com/zahraputri</span>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+    
+
+  <!-- Experience -->
+  <section id="experience">
+
+    <div class="section-title">
+      My <span>Experience</span>
+    </div>
+
+    <div class="title-underline"></div>
+
+    <p class="experience-text">
+      Coming soon...
+    </p>
+
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+
+  
+  © 2026 ZahraPutriFiliyana. Web Developer Portfolio
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
